@@ -164,3 +164,4 @@ REST_FRAMEWORK = {
         'rest_framework.permissions.IsAuthenticated',
     ],
 }
+print("=== ALLOWED_HOSTS LOADED:", ALLOWED_HOSTS)
