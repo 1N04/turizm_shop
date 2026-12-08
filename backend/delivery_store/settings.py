@@ -28,14 +28,10 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
-# Render автоматически внедряет переменную окружения RENDER_EXTERNAL_HOSTNAME
+# Автоматически добавляем домен, назначенный Render
 render_hostname = os.environ.get('RENDER_EXTERNAL_HOSTNAME')
 if render_hostname:
     ALLOWED_HOSTS.append(render_hostname)
-
-# Для локальной разработки
-if not render_hostname:
-    ALLOWED_HOSTS.extend(['localhost', '127.0.0.1'])
 
 # Application definition
 
